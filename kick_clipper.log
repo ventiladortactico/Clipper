@@ -1,0 +1,31 @@
+12:42:18 [asyncio] DEBUG: Using proactor: IocpProactor
+12:42:18 [asyncio] DEBUG: Using proactor: IocpProactor
+12:42:18 [asyncio] DEBUG: Using proactor: IocpProactor
+12:42:18 [asyncio] DEBUG: Using proactor: IocpProactor
+12:42:18 [asyncio] DEBUG: Using proactor: IocpProactor
+12:42:18 [asyncio] DEBUG: Using proactor: IocpProactor
+12:42:18 [httpcore.connection] DEBUG: connect_tcp.started host='api.gradio.app' port=443 local_address=None timeout=3 socket_options=None
+12:42:18 [httpcore.connection] DEBUG: connect_tcp.started host='huggingface.co' port=443 local_address=None timeout=3 socket_options=None
+12:42:18 [httpcore.connection] DEBUG: connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000027CBA087E00>
+12:42:18 [httpcore.connection] DEBUG: start_tls.started ssl_context=<ssl.SSLContext object at 0x0000027CB98E6120> server_hostname='huggingface.co' timeout=3
+12:42:19 [httpcore.connection] DEBUG: start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000027CBA1179D0>
+12:42:19 [httpcore.http11] DEBUG: send_request_headers.started request=<Request [b'GET']>
+12:42:19 [httpcore.http11] DEBUG: send_request_headers.complete
+12:42:19 [httpcore.http11] DEBUG: send_request_body.started request=<Request [b'GET']>
+12:42:19 [asyncio] DEBUG: Using proactor: IocpProactor
+12:42:19 [httpcore.http11] DEBUG: send_request_body.complete
+12:42:19 [httpcore.http11] DEBUG: receive_response_headers.started request=<Request [b'GET']>
+12:42:19 [asyncio] DEBUG: Using proactor: IocpProactor
+12:42:19 [httpcore.connection] DEBUG: connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000027CBA2551D0>
+12:42:19 [httpcore.http11] DEBUG: receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Date', b'Sat, 11 Jul 2026 15:42:19 GMT'), (b'content-encoding', b'gzip'), (b'ETag', b'W/"1523-mQdmV5Bv85jNaKvO4A7GDNtqjeQ"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-6a52645b-2dcb19c87c13d5903b7ff695;4f0535f4-deae-4585-9093-b9ffcb5f17c7'), (b'RateLimit', b'"api";r=499;t=81'), (b'RateLimit-Policy', b'"fixed window";"api";q=500;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'vary', b'Accept-Encoding'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'X-Cache', b'Miss from cloudfront'), (b'Via', b'1.1 de00453852ed7ab67b7787f95a3999d4.cloudfront.net (CloudFront)'), (b'X-Amz-Cf-Pop', b'EZE50-P7'), (b'Alt-Svc', b'h3=":443"; ma=86400'), (b'X-Amz-Cf-Id', b'KSJpTq3GRHgiwf9P8AXLkBVxBy2LMN-aGHnDnx4t5uhYIFKX7rnieg==')])
+12:42:19 [httpcore.connection] DEBUG: start_tls.started ssl_context=<ssl.SSLContext object at 0x0000027CB9904390> server_hostname='api.gradio.app' timeout=3
+12:42:19 [httpx] INFO: HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+12:42:19 [httpcore.http11] DEBUG: receive_response_body.started request=<Request [b'GET']>
+12:42:19 [httpcore.http11] DEBUG: receive_response_body.complete
+12:42:19 [httpcore.http11] DEBUG: response_closed.started
+12:42:19 [httpcore.http11] DEBUG: response_closed.complete
+12:42:19 [httpcore.http11] DEBUG: send_request_headers.started request=<Request [b'HEAD']>
+12:42:19 [httpcore.http11] DEBUG: send_request_headers.complete
+12:42:19 [httpcore.http11] DEBUG: send_request_body.started request=<Request [b'HEAD']>
+12:42:19 [httpcore.http11] DEBUG: send_request_body.complete
+12:42:19 [httpcore.http11] DEBUG: receive_response_headers.started request=<Request [b'HEAD']>

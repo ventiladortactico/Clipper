@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>kick-clipper</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="crt">
+    <header>
+      <h1>&gt; kick-clipper_</h1>
+      <div class="waveform" id="waveform">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </header>
+
+    <section class="panel">
+      <div class="row">
+        <input id="channel" placeholder="nombre_del_canal" autocomplete="off">
+        <button id="btnList">listar vods</button>
+      </div>
+      <div id="vodList" class="vod-list"></div>
+    </section>
+
+    <section class="panel" id="optionsPanel" style="display:none">
+      <div class="opts">
+        <label>clips/vod <input id="clipCount" type="number" value="8" min="1" max="30"></label>
+        <label>min (s) <input id="minLen" type="number" value="20" min="5"></label>
+        <label>max (s) <input id="maxLen" type="number" value="90" min="10"></label>
+        <label>modelo
+          <select id="model">
+            <option value="tiny">tiny</option>
+            <option value="base">base</option>
+            <option value="small" selected>small</option>
+            <option value="medium">medium</option>
+          </select>
+        </label>
+        <label>idioma
+          <select id="language">
+            <option value="es" selected>español</option>
+            <option value="en">inglés</option>
+            <option value="auto">auto-detectar</option>
+          </select>
+        </label>
+
+      </div>
+      <button id="btnProcess">procesar seleccionados</button>
+    </section>
+
+    <section class="panel" id="jobPanel" style="display:none">
+      <div id="jobStatus" class="job-status">esperando...</div>
+      <pre id="jobLog" class="log"></pre>
+    </section>
+
+    <section class="panel" id="clipsPanel" style="display:none">
+      <h2>clips</h2>
+      <div id="clipGrid" class="clip-grid"></div>
+    </section>
+
+    <section class="panel">
+      <h2>live monitor</h2>
+      <div class="row">
+        <input id="liveChannel" placeholder="canal a monitorear" autocomplete="off">
+        <button id="btnCheckLive">check live</button>
+        <button id="btnStartLive">iniciar captura</button>
+        <button id="btnStopLive" style="display:none">detener</button>
+      </div>
+      <div class="opts" style="margin-top:8px">
+        <label>clips/segmento <input id="liveClipCount" type="number" value="5" min="1" max="20"></label>
+        <label>total clips <input id="liveMaxClips" type="number" value="0" min="0" title="0 = sin límite"></label>
+        <label>modelo
+          <select id="liveModel">
+            <option value="tiny" selected>tiny</option>
+            <option value="base">base</option>
+            <option value="small">small</option>
+          </select>
+        </label>
+      </div>
+      <div id="liveStatus" class="job-status" style="margin-top:8px;display:none"></div>
+      <div id="liveClips" class="clip-grid" style="margin-top:8px"></div>
+    </section>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
